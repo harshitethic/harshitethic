@@ -4,9 +4,11 @@
 
 # Harshit Sharma
 
-**Software engineer | AI developer tools · backend reliability · developer security · cross-platform software**
+**Software engineer | Full-stack development · React · FastAPI · Python · JavaScript**
 
-I build and maintain practical developer software with reproducible tests, explicit security boundaries and reviewable changes.
+I build and maintain developer tools across React interfaces, Python APIs and local data workflows, with reproducible tests and reviewable changes.
+
+**Start with [RepoPilot](https://github.com/harshitethic/RepoPilot):** a React + FastAPI application for importing, browsing and searching source repositories. [Watch the browser walkthrough](https://github.com/harshitethic/RepoPilot/blob/main/docs/RepoPilot-live-verified-walkthrough.gif) or [run it locally](https://github.com/harshitethic/RepoPilot/blob/main/docs/first-run.md); source search works without a model API.
 
 [![Portfolio documentation links](https://github.com/harshitethic/harshitethic/actions/workflows/profile-docs.yml/badge.svg)](https://github.com/harshitethic/harshitethic/actions/workflows/profile-docs.yml)
 
@@ -18,10 +20,10 @@ I build and maintain practical developer software with reproducible tests, expli
 
 | Project | Why it matters | Try it / verification |
 | --- | --- | --- |
+| **[RepoPilot](https://github.com/harshitethic/RepoPilot)** · FastAPI / React | Browse and search repository source locally, with optional Ollama Q&A and guarded ZIP/Git imports. | [Real browser walkthrough](https://github.com/harshitethic/RepoPilot/blob/main/docs/RepoPilot-live-verified-walkthrough.gif) · [First-run guide](https://github.com/harshitethic/RepoPilot/blob/main/docs/first-run.md) |
 | **[LeaseLedger](https://github.com/harshitethic/LeaseLedger)** · Python / SQLite | Durable, single-host job queue: fenced worker leases, crash recovery, retries and consistent backups. | [One-command recovery demo](https://github.com/harshitethic/LeaseLedger/blob/main/docs/reproducible-demo.md) · [CI](https://github.com/harshitethic/LeaseLedger/actions/workflows/ci.yml) |
 | **[PatchPilot](https://github.com/harshitethic/PatchPilot)** · Python / FastAPI | Local-first AI coding workflow with bounded execution, fail-closed Docker test isolation and reviewable Git diffs. | [Preview release](https://github.com/harshitethic/PatchPilot/releases/tag/v0.4.0) · [Isolation CI](https://github.com/harshitethic/PatchPilot/actions/workflows/docker-isolation.yml) |
 | **[ClonePeek](https://github.com/harshitethic/clonepeek)** · Python / GitHub Actions | Passive scanner for known editor, package, devcontainer and AI-agent execution hooks in unfamiliar repositories. | [Real CLI replay](https://harshitethic.github.io/clonepeek/#video-demo) · [GitHub Action](https://github.com/marketplace/actions/clonepeek-passive-repository-execution-audit) |
-| **[RepoPilot](https://github.com/harshitethic/RepoPilot)** · FastAPI / React | Browse and search repository source locally, with optional Ollama Q&A and guarded ZIP/Git imports. | [Real browser walkthrough](https://github.com/harshitethic/RepoPilot/blob/main/docs/RepoPilot-live-verified-walkthrough.gif) · [First-run guide](https://github.com/harshitethic/RepoPilot/blob/main/docs/first-run.md) |
 
 **Hands-on evidence:** [Three short engineering case studies](portfolio/field-notes.md) · [Full technical portfolio](portfolio/engineering-case-studies.md) · [Watch/try real demos](portfolio/demo-gallery.md)
 
